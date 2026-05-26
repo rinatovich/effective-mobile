@@ -56,4 +56,5 @@ REST_FRAMEWORK = {
     'DEFAULT_AUTHENTICATION_CLASSES': [],
     'DEFAULT_PERMISSION_CLASSES': [],
     'EXCEPTION_HANDLER': 'config.exceptions.custom_exception_handler',
+    'UNAUTHENTICATED_USER': None,
 }
